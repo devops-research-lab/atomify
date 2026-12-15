@@ -1,14 +1,13 @@
 name: Deploy to GitHub pages
 on:
-  push:
-    branches:
-      - main
+  push: null
 jobs:
   deploy:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [18.x]
+        node-version:
+        - 18.x
     steps:
     - uses: actions/checkout@v1
     - name: Use Node.js ${{ matrix.node-version }}
